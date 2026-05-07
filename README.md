@@ -5,6 +5,7 @@ Links and resources to help with software engineer internship and new grad posit
 ## 📣 Job Boards
 - [PittCSC Internships](https://github.com/pittcsc/Summer2023-Internships) - A list of notable internship job postings for Summer 2023
 - [PittCSC New Grad](https://github.com/pittcsc/New-Grad-Positions-2023) - A list of notable new grad job postings for 2023
+- [Hanzilla Jobs](https://jobs.hanzilla.co/internships/) - A daily-updated Canadian student jobs board for internships, co-ops, and new grad roles across tech and adjacent fields
 - [UW CDIS Career Fairs](https://cdis.wisc.edu/career/) - A list of career fairs hosted by the CDIS, more local companies
 
 ## 🧑‍💼 Interview Prep
