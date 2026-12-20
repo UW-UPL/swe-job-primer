@@ -13,6 +13,7 @@ Links and resources to help with software engineer internship and new grad posit
 - [Quant / Trading Guide](https://docs.google.com/document/d/1Pg7Tw1bJ4GiuvVelmYF9tqfMPOVBlAddMr4Y60u11kA/edit) - High-level guide to HFT firms, introduction to Quant and various study materials.
 - [Codesignal](https://www.codesignal.com/) - Common industry tool for distributing coding exams and practice tests available
 - [Hackerrank](https://www.hackerrank.com/) - Common industry tool for distributing coding exams and practice _questions_ available
+- [Visual Blind 75](https://github.com/itsryry/visual-blind-75) - Blind 75 problems grouped by pattern, with plain-words explanations, Python solutions and step-by-step visual walkthroughs
 
 ## 📚 General Resources
 - [Levels.fyi](https://www.levels.fyi/) - Salary comparison tool for various companies and positions.
